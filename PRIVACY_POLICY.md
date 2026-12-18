@@ -1,57 +1,41 @@
-# Privacy Policy for CLNDR
+# CLNDR Privacy Policy
 
-**Developer:** Surajit Das  
-**App Name:** CLNDR  
-**Package ID:** `com.knownassurajit.clndr_widget.app`  
-**Effective Date:** August 13, 2026  
-**Last Updated:** August 16, 2026
+**Application:** CLNDR (`com.knownassurajit.clndr_widget.app`)<br>
+**Developer:** Surajit Das<br>
+**Effective and last updated:** December 18, 2026
 
-## 1. Overview
+## Overview
 
-CLNDR is a minimal, monochrome, widget-first Android calendar focused on life-grid, year progress, and milestones. It is designed to run locally on the user's device. This Privacy Policy explains how information is handled when you use the Application.
+CLNDR is an Android calendar and life-grid app. It has no account system or app server. Information you enter is stored and used on your device.
 
-The short version: CLNDR does not collect, store, transmit, or share personal data with us or any third-party servers.
+## Information processed on your device
 
-## 2. Information Collection and Storage
+CLNDR stores your birth date and related life-grid settings, theme and display preferences, milestones, and reminder settings in local app storage. If you enable the optional calendar-mirroring feature, CLNDR reads or writes the selected event through Android's calendar provider. If you choose to create an alarm, CLNDR passes the alarm label and time to the Android Clock app. These actions are initiated by you.
 
-- **Local Data Storage:** Birth date, theme, calendar events, milestones, life-grid state, and year-progress configuration are stored **locally on your device** (DataStore and Room).
-- **No Personal Data Collection:** We do not collect, transmit, store, or process personally identifiable information on our servers. We operate no backend for this app.
-- **No Cloud Synchronization:** The Application does not sync data to external servers or cloud services.
-- **Sunrise/Sunset Formula:** Automated day/night theme transitions use an offline mathematical formula (NOAA simplified calculation) that does **not** collect or access your location or location permissions.
+Calendar events may be synchronized by the calendar app or account you use on your device. That synchronization is controlled by the calendar provider and its settings, not by CLNDR.
 
-## 3. Device Permissions
+## Permissions and network access
 
-The Application requests only the permissions required for optional, user-initiated features:
+Calendar permissions are used only for the optional calendar-mirroring feature. Notification and exact-alarm permissions support local milestone reminders; reminders are scheduled on the device. CLNDR does not declare Android's Internet permission and does not send app data to the developer.
 
-- **`POST_NOTIFICATIONS`**: Local milestone reminder notifications.
-- **`SCHEDULE_EXACT_ALARM` / `USE_EXACT_ALARM`**: Fire those reminders at the time you choose.
-- **`READ_CALENDAR` / `WRITE_CALENDAR`**: Optional mirroring of a milestone into the device calendar. Events stay on-device; nothing is sent to us.
-- **`SET_ALARM`**: Optional hand-off to the system Clock app to create an alarm for a milestone. The Clock app is a separate system application.
-- **`RECEIVE_BOOT_COMPLETED`**: Re-schedule local reminders after reboot.
+## Analytics and advertising
 
-Calendar, Clock, and notification features are off until you enable them on a milestone.
+CLNDR does not include advertising, analytics, tracking, or crash-reporting SDKs.
 
-## 4. Third-Party Services & Analytics
+## Storage, retention, and deletion
 
-- **No Third-Party SDKs:** The Application contains no third-party tracking, analytics, crash reporting, or advertising SDKs.
-- **No Ads:** The Application is ad-free.
+Your data remains in local app storage until you clear CLNDR's app data or uninstall it. Android device backup or transfer features may back up or restore app data according to your device and account settings. Calendar entries mirrored into another calendar are governed by that calendar provider and may need to be removed there separately.
 
-## 5. Security
+## Children
 
-Your data stays on your device. Security depends on your device-level protections (PIN, passphrase, biometrics). Uninstalling the Application removes locally stored database entries.
+CLNDR does not knowingly collect personal information from children or other users.
 
-## 6. Children's Privacy
+## Public repository and policy hosting
 
-The Application does not address or collect data from anyone under the age of 13.
+CLNDR's source code and this policy are published in a public GitHub repository. Do not post birth dates, calendar details, milestones, or other personal information in public issues or pull requests. This policy is hosted at [`/legal/privacy/`](https://knownassurajit.github.io/clndr/legal/privacy/). GitHub Pages may process technical request information, such as an IP address and browser information, when you visit the policy page; see GitHub's privacy statement for its practices.
 
-## 7. Changes to This Privacy Policy
+## Changes and contact
 
-We may update this Privacy Policy from time to time. Changes will be reflected in this document in the repository.
+We may update this policy when app features or data practices change. Questions or privacy requests: **surajit@duck.com**.
 
-## 8. Contact Us
-
-If you have questions about this Privacy Policy, contact:
-
-- **Developer:** Surajit Das
-- **Email:** surajit@duck.com
-- **GitHub Repository:** [https://github.com/knownassurajit/clndr](https://github.com/knownassurajit/clndr)
+Repository: [github.com/knownassurajit/clndr](https://github.com/knownassurajit/clndr)
