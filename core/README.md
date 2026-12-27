@@ -1,19 +1,17 @@
-# 📦 Clndr Core Module (`clndr/core`)
+# 📦 Clndr Core Modules (`clndr/core`)
 
-The `core` module contains domain models, Room database schemas, repository implementations, and shared utilities for the Clndr application.
+The core Gradle modules provide shared date calculations, persistence, domain operations, and design-system components.
 
 ---
 
-## 🏗️ Directory & Layer Structure
+## 🏗️ Module Structure
 
 ```text
 core/
-├── database/              # Room Database entity definitions & DAO interfaces
-│   ├── schemas/           # Room JSON migration schema exports
-│   ├── entity/            # Database table entities (CalendarEvent, LifeGridEntry)
-│   └── dao/               # Room Data Access Objects
-├── domain/                # Business logic, state models, and use cases
-└── data/                  # Repository implementations & data sources
+├── database/       # Room database, MilestoneEntity, DAO, and migrations
+├── datetime/       # Pure-JVM life-grid, progress, and sunrise/sunset calculations
+├── designsystem/   # Shared Compose components, theme, and tokens
+└── domain/         # Milestone models, repository, scheduling, and use cases
 ```
 
 ---
@@ -21,6 +19,9 @@ core/
 ## ⚙️ Testing
 
 ```bash
-# Run unit tests for core module
-./gradlew :core:database:test
+# Pure-JVM calculation tests
+./gradlew :core:datetime:test
+
+# Room DAO instrumentation tests (requires an emulator/device)
+./gradlew :core:database:connectedDebugAndroidTest
 ```
