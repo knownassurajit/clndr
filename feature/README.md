@@ -1,6 +1,6 @@
 # 🎨 Clndr Feature Modules (`clndr/feature`)
 
-The `feature` directory encapsulates dynamic feature modules providing distinct user interface screens and widget components for Clndr.
+The `feature` directory contains regular Gradle modules for Clndr's life-grid, milestone, and widget interfaces.
 
 ---
 
@@ -8,13 +8,15 @@ The `feature` directory encapsulates dynamic feature modules providing distinct 
 
 ```text
 feature/
-├── lifegrid/              # Life grid visualization screen & progression charts
-└── widgets/               # Jetpack Glance home screen calendar & progress widgets
+├── lifegrid/              # Life-grid, year-calendar, and year-progress screens
+├── milestones/            # Milestone list and edit screens with ViewModels
+└── widgets/               # Jetpack Glance life, year, and goals widgets
 ```
 
 ---
 
 ## 🛠️ Components
 
-- **`lifegrid`**: Implements `YearProgressScreen.kt` visualizing yearly progress bars and milestone indicators.
-- **`widgets`**: Implements Glance app widgets (`WidgetUi.kt`) for home screen integration.
+- **`lifegrid`**: Implements `LifeGridScreen.kt`, `YearCalendarScreen.kt`, and `YearProgressScreen.kt`.
+- **`milestones`**: Implements milestone list and editor screens; persistence and reminder scheduling are implemented in `core/domain` and the application module.
+- **`widgets`**: Implements Glance widgets, shared widget UI, and refresh behavior.
